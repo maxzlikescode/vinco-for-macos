@@ -47,9 +47,7 @@ the native or game function they use and where that knowledge comes from.
 > [!IMPORTANT]
 > **Fork and platform support.** This project is a ViceHook-based fork. It also includes compatibility for **macOS
 > through WinMac**, using a separate mod loader maintained in another repository. The loader is distributed and
-> maintained separately; this repository contains the VINCØ-side integration. Add the loader repository link here
-> when publishing: `[WinMac mod loader](YOUR-LOADER-REPOSITORY-URL)`.
-
+> maintained separately; this repository contains the VINCØ-side integration. 
 > [!IMPORTANT]
 > **VINCØ is an independent project.** It is inspired by and built on the open-source ViceHook, but it is **not
 > made, maintained or supported by ViceHook or its author**. Please send VINCØ bugs, questions and wishes **only to
